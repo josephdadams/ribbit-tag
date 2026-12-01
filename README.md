@@ -258,11 +258,11 @@ Each Toadhog has its own engine that revs as it speeds up. A speeding Toadhog bu
 ### Holiday maps
 
 <!-- HOLIDAY-MAP:START -->
-### Now on the menu: Harvest Farm
+### Now on the menu: Santa's Village
 
-The Thanksgiving map is available until Nov 30. Look for it under **Limited time** on the map picker.
+The Christmas and New Year map is available until Jan 6. Look for it under **Limited time** on the map picker.
 
-![Harvest Farm](docs/screenshots/holiday-farm.png)
+![Santa's Village](docs/screenshots/holiday-santa.png)
 <!-- HOLIDAY-MAP:END -->
 
 Some maps only show up on the menu (under **Limited time**) around a holiday:
